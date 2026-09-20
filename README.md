@@ -12,7 +12,7 @@ Vision Engineer at Cognex with practical experience building and deploying end-t
 
 ## Action Center
 <p align="center">
-  <a href="https://linkedin.com/in/surya-a-luci" target="_blank">
+  <a href="www.linkedin.com/in/sooriyaa" target="_blank">
     <img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="40"/>
   </a>
   <a href="mailto:suryaarumugam.official@gmail.com" target="_blank">
